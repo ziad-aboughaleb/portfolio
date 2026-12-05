@@ -50,7 +50,7 @@ A modern, responsive developer portfolio built with **Next.js 16**, **React 19**
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/ziad-wdev/portfolio.git
+git clone https://github.com/ziad-aboughaleb/portfolio.git
 cd portfolio
 
 # 2. Install dependencies
@@ -265,7 +265,7 @@ MIT License — see [LICENSE](./LICENSE) for details.
 
 ## Links
 
-- **Live Site:** [ziad.dev](https://ziad.dev) (or your deployment URL)
-- **GitHub:** [@ziad-wdev](https://github.com/ziad-wdev)
-- **LinkedIn:** [in/ziad-wdev](https://www.linkedin.com/in/ziad-wdev)
-- **Email:** ziadahmed2371@gmail.com
+- **Live Site:** [ziad.dev](https://ziad-aboughaleb.vercel.app) (or your deployment URL)
+- **GitHub:** [@ziad-aboughaleb](https://github.com/ziad-aboughaleb)
+- **LinkedIn:** [in/ziad-aboughaleb](https://www.linkedin.com/in/ziad-aboughaleb)
+- **Email:** ziadaboughaleb@gmail.com

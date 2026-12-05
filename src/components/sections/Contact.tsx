@@ -25,11 +25,11 @@ export default function Contact() {
                 email
               </p>
               <Link
-                href="mailto:ziadahmed2371@gmail.com"
+                href="mailto:ziadaboughaleb@gmail.com"
                 target="_blank"
                 className="text-dark dark:text-light text-lg font-bold"
               >
-                ziadahmed2371@gmail.com
+                ziadaboughaleb@gmail.com
               </Link>
             </div>
           </div>
@@ -43,11 +43,11 @@ export default function Contact() {
                 linkedin
               </p>
               <Link
-                href="https://www.linkedin.com/in/ziad-wdev"
+                href="https://www.linkedin.com/in/ziad-aboughaleb"
                 target="_blank"
                 className="text-dark dark:text-light text-lg font-bold"
               >
-                in/ziad-wdev
+                in/ziad-aboughaleb
               </Link>
             </div>
           </div>

@@ -58,12 +58,7 @@
   {
     "name": "Digital Pro",
     "description": "A modern, fully responsive marketing agency landing page featuring smooth-scroll navigation and dynamic service cards.",
-    "topics": [
-      "javascript",
-      "react",
-      "tailwindcss",
-      "vite"
-    ],
+    "topics": ["javascript", "react", "tailwindcss", "vite"],
     "pageUrl": "https://ziad-aboughaleb.github.io/DigitalPro/",
     "githubUrl": "https://github.com/ziad-aboughaleb/DigitalPro",
     "imageUrl": "/projects/digitalpro.jpeg"
@@ -71,12 +66,7 @@
   {
     "name": "Fresh Flavor",
     "description": "A professional, mobile-first landing page built with Bootstrap to ensure cross-browser compatibility and a modern aesthetic.",
-    "topics": [
-      "bootstrap5",
-      "css3",
-      "html5",
-      "javascript"
-    ],
+    "topics": ["bootstrap5", "css3", "html5", "javascript"],
     "pageUrl": "https://ziad-aboughaleb.github.io/FreshFlavor/",
     "githubUrl": "https://github.com/ziad-aboughaleb/FreshFlavor",
     "imageUrl": "/projects/freshflavor.jpeg"
@@ -84,14 +74,9 @@
   {
     "name": "AESTHETIC",
     "description": "A foundational web development project demonstrating the power of semantic HTML5 and modern CSS3 layout techniques.",
-    "topics": [
-      "css3",
-      "html5",
-      "responsive-design",
-      "web-standards"
-    ],
+    "topics": ["css3", "html5", "responsive-design", "web-standards"],
     "pageUrl": "https://ziad-aboughaleb.github.io/AESTHETIC/",
     "githubUrl": "https://github.com/ziad-aboughaleb/AESTHETIC",
-    "imageUrl": "/projects/aesthetic.jpeg"
+    "imageUrl": "https://via.placeholder.com/1920x1080.png?text=Preview+Coming+Soon"
   }
 ]

@@ -11,21 +11,21 @@ export default function Footer() {
         </p>
         <div className="flex-center gap-6 text-xl">
           <Link
-            href="https://github.com/ziad-wdev"
+            href="https://github.com/ziad-aboughaleb"
             target="_blank"
             className="text-dark-5 dark:text-light-5 hover:text-accent dark:hover:text-accent-light"
           >
             <Icon icon="lucide:github" />
           </Link>
           <Link
-            href="https://www.linkedin.com/in/ziad-wdev"
+            href="https://www.linkedin.com/in/ziad-aboughaleb"
             target="_blank"
             className="text-dark-5 dark:text-light-5 hover:text-accent dark:hover:text-accent-light"
           >
             <Icon icon="lucide:linkedin" />
           </Link>
           <Link
-            href="mailto:ziadahmed2371@gmail.com"
+            href="mailto:ziadaboughaleb@gmail.com"
             target="_blank"
             className="text-dark-5 dark:text-light-5 hover:text-accent dark:hover:text-accent-light"
           >

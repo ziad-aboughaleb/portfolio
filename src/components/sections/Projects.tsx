@@ -18,7 +18,7 @@ export default function Projects() {
             </p>
           </div>
           <Link
-            href="https://github.com/ziad-wdev"
+            href="https://github.com/ziad-aboughaleb"
             target="_blank"
             className="flex-center text-accent dark:text-accent-light ml-auto gap-2 hover:underline"
           >

@@ -37,7 +37,7 @@ export default function Form() {
             senderName: value.name,
             senderEmail: value.email,
             message: value.message,
-            email: "ziadahmed2371@gmail.com",
+            email: "ziadaboughaleb@gmail.com",
             date: new Date().toLocaleString("en-US", {
               dateStyle: "long",
               timeStyle: "short",
