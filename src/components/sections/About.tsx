@@ -6,26 +6,30 @@ export default function About() {
           <h2>About My Journey</h2>
           <div className="space-y-4">
             <p>
-              I started my coding journey a year ago, driven by a curiosity for how things work on
-              the internet. What began as simple HTML/CSS experiments quickly evolved into a passion
-              for building complex, scalable web applications.
+              I started my coding journey a year ago, driven by a curiosity for
+              how things work on the internet. What began as simple HTML/CSS
+              experiments quickly evolved into a passion for building complex,
+              scalable web applications.
             </p>
             <p>
-              Today, I specialize in full-stack development, focusing on creating seamless user
-              experiences backed by robust server-side logic. I believe in writing clean,
-              maintainable code and constantly learning new technologies to stay at the forefront of
+              Today, I specialize in full-stack development, focusing on
+              creating seamless user experiences backed by robust server-side
+              logic. I believe in writing clean, maintainable code and
+              constantly learning new technologies to stay at the forefront of
               the industry.
             </p>
             <p>
-              When I&apos;m not coding, you can find me exploring new video games, reading about
-              science theories, or experimenting with new technologies.
+              When I&apos;m not coding, you can find me exploring new video
+              games, reading about science theories, or experimenting with new
+              technologies.
             </p>
           </div>
         </div>
         <div className="grid w-full grid-cols-1 gap-8 md:grid-cols-3 lg:grid-cols-2">
           <div className="dark-card">
             <h4 className="mb-4 flex items-center gap-2">
-              <span className="bg-accent inline-block size-2 rounded-full"></span> Frontend
+              <span className="bg-accent inline-block size-2 rounded-full"></span>{" "}
+              Frontend
             </h4>
             <div className="flex flex-wrap gap-2">
               <span className="skill-badge">HTML/CSS</span>
@@ -43,7 +47,8 @@ export default function About() {
           </div>
           <div className="dark-card">
             <h4 className="mb-4 flex items-center gap-2">
-              <span className="bg-accent inline-block size-2 rounded-full"></span> Backend
+              <span className="bg-accent inline-block size-2 rounded-full"></span>{" "}
+              Backend
             </h4>
             <div className="flex flex-wrap gap-2">
               <span className="skill-badge">Node.js</span>
@@ -57,8 +62,8 @@ export default function About() {
           </div>
           <div className="dark-card">
             <h4 className="mb-4 flex items-center gap-2">
-              <span className="bg-accent inline-block size-2 rounded-full"></span> Tools &amp;
-              Integrations
+              <span className="bg-accent inline-block size-2 rounded-full"></span>{" "}
+              Tools &amp; Integrations
             </h4>
             <div className="flex flex-wrap gap-2">
               <span className="skill-badge">Git &amp; GitHub</span>
@@ -73,5 +78,5 @@ export default function About() {
         </div>
       </div>
     </section>
-  )
+  );
 }

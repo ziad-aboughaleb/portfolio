@@ -1,8 +1,8 @@
-import About from '@/components/sections/About'
-import Contact from '@/components/sections/Contact'
-import Footer from '@/components/sections/Footer'
-import Home from '@/components/sections/Home'
-import Projects from '@/components/sections/Projects'
+import About from "@/components/sections/About";
+import Contact from "@/components/sections/Contact";
+import Footer from "@/components/sections/Footer";
+import Home from "@/components/sections/Home";
+import Projects from "@/components/sections/Projects";
 
 export default function Page() {
   return (
@@ -13,5 +13,5 @@ export default function Page() {
       <Contact />
       <Footer />
     </>
-  )
+  );
 }

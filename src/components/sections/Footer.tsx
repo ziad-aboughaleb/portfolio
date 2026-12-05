@@ -1,6 +1,6 @@
-import Link from 'next/link'
+import Link from "next/link";
 
-import { Icon } from '@iconify/react'
+import { Icon } from "@iconify/react";
 
 export default function Footer() {
   return (
@@ -34,5 +34,5 @@ export default function Footer() {
         </div>
       </div>
     </footer>
-  )
+  );
 }
